@@ -1,14 +1,10 @@
-# Fast Food Template
-
-![Fast Food Template preview](preview.png)
-
-A lightweight, responsive Astro template for a fast food restaurant website, built with Tailwind CSS and vanilla JavaScript.
+# asc-vina-norte
 
 ## Quick start
 
 ```bash
-git clone https://github.com/martinvasquez1/fastfood-template
-cd fastfood-template
+git clone https://github.com/MaycolZ/asc-vina-norte.git
+cd asc-vina-norte
 npm install
 npm run dev
 ```
