@@ -13,20 +13,22 @@
   @apply mx-auto max-w-5xl px-10;
 }
 
-body {
-  color: var(--color-content);
-}
+@layer base {
+  body {
+    color: var(--color-content);
+  }
 
-h1,
-h2,
-h3,
-h4,
-h5,
-h6 {
-  font-family: var(--font-lilita-one), sans-serif;
-  color: var(--color-headers);
-}
+  h1,
+  h2,
+  h3,
+  h4,
+  h5,
+  h6 {
+    font-family: var(--font-lilita-one), sans-serif;
+    color: var(--color-headers);
+  }
 
-p {
-  font-family: var(--font-dm-sans), sans-serif;
+  p {
+    font-family: var(--font-dm-sans), sans-serif;
+  }
 }

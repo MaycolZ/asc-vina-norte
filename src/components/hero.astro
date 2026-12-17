@@ -1,26 +1,11 @@
 ---
-import { Image } from 'astro:assets';
-import cheesburger from '../assets/images/classic_cheeseburger.jpg';
-
-import Phone from './../assets/icons/phone.svg';
-import siteData from '../data.json';
 ---
 
-<div class="flex flex-col gap-4 md:flex-row py-10 max-width-container">
-  <div class="flex-col flex gap-2 flex-1 justify-center">
-    <h1 class="text-5xl">
-      Lorem ipsum <span class="text-primary">dolor</span> sit.
-    </h1>
-    <p>
-      Lorem ipsum dolor sit amet consectetur adipisicing elit. Accusamus quaerat autem pariatur
-      quidem excepturi iste qui! Magni unde debitis mollitia?
-    </p>
-    <div class="flex gap-2 mt-4 items-center">
-      <Phone width={16} />
-      <p class="text-sm">{siteData.phone}</p>
-    </div>
-  </div>
-  <div class="flex-1 min-h-48">
-    <Image src={cheesburger} alt="" />
+<div class="relative py-32 md:py-56 bg-[url('./../assets/images/hero.jpg')] bg-cover">
+  <div class="absolute inset-0 bg-black/50"></div>
+
+  <div class="text-center max-width-container text-white relative">
+    <h1 class="text-5xl pb-3 text-white">Agrupación Social y Cultural Viña Norte</h1>
+    <h2 class="text-white">Donde la cultura se piensa, se crea y se comparte en comunidad</h2>
   </div>
 </div>
