@@ -2,6 +2,7 @@
 import Layout from '../layouts/Layout.astro';
 import { Image } from 'astro:assets';
 import aboutImage from '../assets/images/aboutImage.jpg';
+import MisionVision from '../components/mision-vision.astro';
 ---
 
 <Layout>
@@ -19,4 +20,5 @@ import aboutImage from '../assets/images/aboutImage.jpg';
       <Image src={aboutImage} alt=" " class="w-full h-full object-cover rounded-main" />
     </div>
   </div>
+  <MisionVision />
 </Layout>
