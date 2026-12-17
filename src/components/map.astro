@@ -1,0 +1,24 @@
+---
+const { useGoogleMaps } = Astro.props;
+---
+
+{useGoogleMaps ? (
+  <iframe
+    src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d193597.01649970637!2d-74.14431124085523!3d40.697024322933686!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x89c24fa5d33f083b%3A0xc80b8f06e177fe62!2sNueva%20York%2C%20EE.%20UU.!5e0!3m2!1ses-419!2scl!4v1791941603157!5m2!1ses-419!2scl"
+    width="600"
+    height="450"
+    style="border:0;width: 100%;"
+    allowfullscreen=""
+    loading="lazy"
+    referrerpolicy="strict-origin-when-cross-origin"
+  />
+) : (
+  <>
+    <iframe
+      width="425"
+      height="350"
+      src="https://www.openstreetmap.org/export/embed?bbox=-74.51889038085939%2C40.452694776190064%2C-73.61251831054689%2C40.9415270946638&layer=mapnik"
+      style="border: 1px solid black; width: 100%"
+    />
+  </>
+)}

@@ -1,0 +1,43 @@
+---
+import Star from './../assets/icons/star.svg';
+
+const feedback = [
+  {
+    text: 'Lorem ipsum dolor, sit amet consectetur adipisicing elit. Voluptate odio aspernatur non id, doloremque nobis! Ipsa aliquid nihil voluptatem!',
+    name: 'Lucia',
+  },
+  {
+    text: 'Lorem ipsum dolor, sit amet consectetur adipisicing elit. Voluptate odio aspernatur non id, doloremque nobis! Ipsa aliquid nihil voluptatem!',
+    name: 'Steve',
+  },
+];
+---
+
+<div class="py-36 max-width-container">
+  <div>
+    <h2 class="text-5xl text-center">
+      Lorem ipsum <span class="text-primary">dolor</span>
+    </h2>
+    <div class="flex justify-center pt-3">
+      <p class="max-w-3xl text-center">
+        Lorem ipsum dolor sit amet consectetur, adipisicing elit. Aspernatur a, blanditiis nemo
+        natuLucs minima excepturi? Voluptate?
+      </p>
+    </div>
+  </div>
+  <div class="flex flex-col md:flex-row gap-4 mt-6">
+    {feedback.map((data) => {
+      return (
+        <div class="p-8 border-2 border-gray-200 rounded-main bg-gray-100">
+          <div class="flex gap:1 pb-2">
+            {Array.from({ length: 5 }, () => (
+              <Star width={20} height={20} fill="#ffc927" stroke-width={0} />
+            ))}
+          </div>
+          <p>{data.text}</p>
+          <p class="font-bold">{data.name}</p>
+        </div>
+      );
+    })}
+  </div>
+</div>

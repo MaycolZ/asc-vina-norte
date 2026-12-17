@@ -1,0 +1,22 @@
+---
+import Layout from '../layouts/Layout.astro';
+import { Image } from 'astro:assets';
+import aboutImage from '../assets/images/aboutImage.jpg';
+---
+
+<Layout>
+  <div class="flex flex-col gap-4 md:flex-row py-10 max-width-container">
+    <div class="flex-col flex gap-14 flex-1 justify-center">
+      <h1 class="text-5xl">Lorem ipsum dolor sit.</h1>
+      <p>
+        Lorem ipsum dolor sit, amet consectetur adipisicing elit. Magnam minima, laboriosam esse
+        perspiciatis earum incidunt ratione ducimus iusto id, officiis beatae at dicta consequatur
+        quas, maxime temporibus quos veniam possimus omnis hic animi? Corporis, aspernatur quam
+        ratione iusto fugiat temporibus!
+      </p>
+    </div>
+    <div class="flex-1 min-h-48">
+      <Image src={aboutImage} alt=" " class="w-full h-full object-cover rounded-main" />
+    </div>
+  </div>
+</Layout>

@@ -1,0 +1,32 @@
+@import 'tailwindcss';
+
+@theme {
+  --color-primary: #e5283a;
+
+  --radius-main: 0.5rem;
+
+  --color-headers: #030712;
+  --color-content: #030712;
+}
+
+@utility max-width-container {
+  @apply mx-auto max-w-5xl px-10;
+}
+
+body {
+  color: var(--color-content);
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  font-family: var(--font-lilita-one), sans-serif;
+  color: var(--color-headers);
+}
+
+p {
+  font-family: var(--font-dm-sans), sans-serif;
+}

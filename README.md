@@ -1,36 +1,24 @@
-# Astro Starter Kit: Basics
+# Fast Food Template
 
-```sh
-npm create astro@latest -- --template basics
+![Fast Food Template preview](preview.png)
+
+A lightweight, responsive Astro template for a fast food restaurant website, built with Tailwind CSS and vanilla JavaScript.
+
+## Quick start
+
+```bash
+git clone https://github.com/martinvasquez1/fastfood-template
+cd fastfood-template
+npm install
+npm run dev
 ```
 
-> 🧑‍🚀 **Seasoned astronaut?** Delete this file. Have fun!
+## Customize
 
-## 🚀 Project Structure
+- Edit `src/styles/globals.css` to update the site’s CSS variables.
+- Update the `src/data.json` file to change parts of the website content.
 
-Inside of your Astro project, you'll see the following folders and files:
-
-```text
-/
-├── public/
-│   └── favicon.svg
-├── src
-│   ├── assets
-│   │   └── astro.svg
-│   ├── components
-│   │   └── Welcome.astro
-│   ├── layouts
-│   │   └── Layout.astro
-│   └── pages
-│       └── index.astro
-└── package.json
-```
-
-To learn more about the folder structure of an Astro project, refer to [our guide on project structure](https://docs.astro.build/en/basics/project-structure/).
-
-## 🧞 Commands
-
-All commands are run from the root of the project, from a terminal:
+## Commands
 
 | Command                   | Action                                           |
 | :------------------------ | :----------------------------------------------- |
@@ -40,7 +28,3 @@ All commands are run from the root of the project, from a terminal:
 | `npm run preview`         | Preview your build locally, before deploying     |
 | `npm run astro ...`       | Run CLI commands like `astro add`, `astro check` |
 | `npm run astro -- --help` | Get help using the Astro CLI                     |
-
-## 👀 Want to learn more?
-
-Feel free to check [our documentation](https://docs.astro.build) or jump into our [Discord server](https://astro.build/chat).

@@ -1,0 +1,32 @@
+---
+import Logo from '../components/logo.astro';
+import Clock from './../assets/icons/clock.svg';
+---
+
+<div>
+  <div class="text-center bg-gray-100 border-b border-gray-200 py-1">
+    <div class="flex gap-2 items-center max-width-container">
+      <Clock width={16} />
+      <p class="text-sm">Open Monday–Sunday · 11 AM–10 PM</p>
+    </div>
+  </div>
+  <div class="py-4 flex items-center justify-between flex-col gap-4 sm:flex-row max-width-container">
+    <div>
+      <Logo />
+    </div>
+
+    <nav>
+      <ul class="flex gap-4">
+        <li>
+          <a href="/">Home</a>
+        </li>
+        <li>
+          <a href="/about">About</a>
+        </li>
+        <li>
+          <a href="/menu">Menu</a>
+        </li>
+      </ul>
+    </nav>
+  </div>
+</div>
