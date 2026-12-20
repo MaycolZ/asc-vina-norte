@@ -6,19 +6,227 @@ import MisionVision from '../components/mision-vision.astro';
 ---
 
 <Layout>
-  <div class="flex flex-col gap-4 md:flex-row py-10 max-width-container">
-    <div class="flex-col flex gap-14 flex-1 justify-center">
-      <h1 class="text-5xl">Lorem ipsum dolor sit.</h1>
-      <p>
-        Lorem ipsum dolor sit, amet consectetur adipisicing elit. Magnam minima, laboriosam esse
-        perspiciatis earum incidunt ratione ducimus iusto id, officiis beatae at dicta consequatur
-        quas, maxime temporibus quos veniam possimus omnis hic animi? Corporis, aspernatur quam
-        ratione iusto fugiat temporibus!
-      </p>
-    </div>
-    <div class="flex-1 min-h-48">
-      <Image src={aboutImage} alt=" " class="w-full h-full object-cover rounded-main" />
-    </div>
+  <div>
+    <section class="pb-16 pt-36 md:pb-24 md:pt-28">
+      <div class="max-width-container grid items-center gap-10 md:grid-cols-2 md:gap-14">
+        <div class="max-w-xl">
+          <p class="mb-6 flex items-center gap-3 text-xs font-semibold tracking-widest text-purple-900">
+            <span class="h-px w-8 bg-primary" aria-hidden="true"></span>
+            AGRUPACIÓN SOCIAL Y CULTURAL
+          </p>
+          <h1 class="text-4xl leading-tight md:text-5xl">
+            La cultura nos <span class="text-purple-900">reúne</span>, la comunidad
+            <span class="text-purple-900">nos mueve.</span>
+          </h1>
+          <p class="mt-6 max-w-lg text-lg leading-relaxed text-gray-700">
+            Somos una organización social y cultural de Reñaca Alto que impulsa las artes, los
+            oficios y la participación comunitaria.
+          </p>
+          <p class="mt-8 inline-flex items-center gap-3 border-l-2 border-primary py-1 pl-3 text-sm font-medium text-gray-600">
+            Reñaca Alto · Viña del Mar
+          </p>
+        </div>
+
+        <figure class="relative md:mt-6">
+          <span
+            class="absolute -right-3 -top-3 size-16 rounded-full border border-purple-200 md:-right-4 md:-top-4 md:size-20"
+            aria-hidden="true"
+          ></span>
+          <div class="relative aspect-video max-h-80 overflow-hidden rounded-xl">
+            <Image
+              src={aboutImage}
+              alt="Una persona participa en una actividad comunitaria"
+              class="h-full w-full object-cover object-right"
+            />
+          </div>
+          <figcaption class="mt-4 flex items-center gap-3 text-xs tracking-wide text-gray-500">
+            <span class="h-px w-8 bg-purple-300" aria-hidden="true"></span>
+            Reñaca Alto · Viña del Mar
+          </figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <MisionVision />
+
+    <section class="border-y border-gray-200 bg-stone-50 py-16 md:py-24">
+      <div class="max-width-container grid gap-8 md:grid-cols-3 md:gap-12">
+        <div>
+          <p class="flex items-center gap-3 text-xs font-semibold tracking-widest text-purple-900">
+            <span class="size-2 rounded-full bg-primary" aria-hidden="true"></span>
+            NUESTRA IDENTIDAD
+          </p>
+        </div>
+        <div class="md:col-span-2">
+          <h2 class="max-w-3xl text-3xl leading-tight md:text-4xl">
+            Un espacio donde las ideas se convierten en comunidad
+          </h2>
+          <div class="mt-7 border-l-2 border-purple-200 pl-5 md:pl-7">
+            <p class="max-w-2xl text-lg leading-relaxed text-gray-700">
+              Buscamos promover el acceso democrático a la cultura, generar espacios de encuentro y
+              fomentar la participación de las personas a través de las artes y los oficios.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="py-16 md:py-24">
+      <div class="max-width-container grid gap-10 md:grid-cols-3 md:gap-12">
+        <div>
+          <p class="mb-5 flex items-center gap-3 text-xs font-semibold tracking-widest text-purple-900">
+            <span class="h-px w-8 bg-primary" aria-hidden="true"></span>
+            NUESTRA HISTORIA
+          </p>
+          <h2 class="max-w-sm text-3xl leading-tight md:text-4xl">
+            Todo comienza con una idea
+          </h2>
+        </div>
+
+        <ol class="space-y-0 border-l border-purple-200 pl-7 md:col-span-2 md:ml-3 md:pl-8">
+          <li class="relative grid gap-2 pb-9 md:grid-cols-3 md:gap-6 md:pb-12">
+            <span
+              class="absolute -left-8 top-1 size-3 rounded-full border-2 border-white bg-purple-900"
+              aria-hidden="true"
+            ></span>
+            <p class="text-lg font-semibold leading-snug text-purple-900">
+              5 de marzo de 2025
+            </p>
+            <div class="md:col-span-2">
+              <h3 class="text-xl leading-snug md:text-2xl">
+                Nace la Agrupación Social y Cultural Viña Norte
+              </h3>
+              <p class="mt-3 leading-relaxed text-gray-700">
+                Se funda la agrupación en Reñaca Alto, Viña del Mar.
+              </p>
+            </div>
+          </li>
+          <li class="relative grid gap-2 md:grid-cols-3 md:gap-6">
+            <span
+              class="absolute -left-8 top-1 size-3 rounded-full border-2 border-white bg-primary"
+              aria-hidden="true"
+            ></span>
+            <p class="text-lg font-semibold leading-snug text-purple-900">Actualidad</p>
+            <div class="md:col-span-2">
+              <h3 class="text-xl leading-snug md:text-2xl">
+                Un espacio cultural para la comunidad
+              </h3>
+              <p class="mt-3 leading-relaxed text-gray-700">
+                Trabajamos por consolidar un espacio cultural comunitario en Reñaca Alto.
+              </p>
+            </div>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <section class="bg-stone-50 py-16 md:py-24">
+      <div class="max-width-container">
+        <div class="mb-10 md:mb-12">
+          <p class="mb-4 flex items-center gap-3 text-xs font-semibold tracking-widest text-purple-900">
+            <span class="h-px w-8 bg-primary" aria-hidden="true"></span>
+            LO QUE NOS MUEVE
+          </p>
+          <h2 class="text-3xl md:text-4xl">Nuestros valores</h2>
+        </div>
+
+        <div class="grid gap-x-10 sm:grid-cols-2">
+          <article class="grid grid-cols-12 items-start gap-3 border-t border-gray-200 py-6 md:gap-4">
+            <span class="col-span-1 pt-2 text-sm font-semibold tracking-wide text-purple-700">01</span>
+            <span class="col-span-2 flex size-10 items-center justify-center rounded-full bg-purple-100">
+              <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" class="size-5 text-purple-900">
+                <circle cx="9" cy="8" r="3" stroke="currentColor" stroke-width="1.7" />
+                <path d="M3.5 19v-1.2a5.5 5.5 0 0 1 11 0V19h-11Z" stroke="currentColor" stroke-width="1.7" />
+                <path d="M16 5.5a3 3 0 0 1 0 5.8M17 14a5 5 0 0 1 3.5 4.8V19H18" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" />
+              </svg>
+            </span>
+            <div class="col-span-9">
+              <h3 class="text-xl">Comunidad</h3>
+              <p class="mt-2 text-sm leading-relaxed text-gray-700">
+                Creemos en el encuentro, la colaboración y los vínculos entre personas.
+              </p>
+            </div>
+          </article>
+
+          <article class="grid grid-cols-12 items-start gap-3 border-t border-gray-200 py-6 md:gap-4">
+            <span class="col-span-1 pt-2 text-sm font-semibold tracking-wide text-purple-700">02</span>
+            <span class="col-span-2 flex size-10 items-center justify-center rounded-full bg-purple-100">
+              <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" class="size-5 text-purple-900">
+                <path d="M20.2 8.8c0 5.2-8.2 10.1-8.2 10.1S3.8 14 3.8 8.8A4.3 4.3 0 0 1 12 6.6a4.3 4.3 0 0 1 8.2 2.2Z" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round" />
+              </svg>
+            </span>
+            <div class="col-span-9">
+              <h3 class="text-xl">Inclusión</h3>
+              <p class="mt-2 text-sm leading-relaxed text-gray-700">
+                Promovemos un espacio abierto, diverso y accesible.
+              </p>
+            </div>
+          </article>
+
+          <article class="grid grid-cols-12 items-start gap-3 border-t border-gray-200 py-6 md:gap-4">
+            <span class="col-span-1 pt-2 text-sm font-semibold tracking-wide text-purple-700">03</span>
+            <span class="col-span-2 flex size-10 items-center justify-center rounded-full bg-purple-100">
+              <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" class="size-5 text-purple-900">
+                <path d="m12 2 1.7 6.3L20 10l-6.3 1.7L12 18l-1.7-6.3L4 10l6.3-1.7L12 2Z" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round" />
+                <path d="m19 15 .8 2.2L22 18l-2.2.8L19 21l-.8-2.2L16 18l2.2-.8L19 15Z" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round" />
+              </svg>
+            </span>
+            <div class="col-span-9">
+              <h3 class="text-xl">Creatividad</h3>
+              <p class="mt-2 text-sm leading-relaxed text-gray-700">
+                Impulsamos las artes, los oficios y las distintas formas de expresión.
+              </p>
+            </div>
+          </article>
+
+          <article class="grid grid-cols-12 items-start gap-3 border-t border-gray-200 py-6 md:gap-4">
+            <span class="col-span-1 pt-2 text-sm font-semibold tracking-wide text-purple-700">04</span>
+            <span class="col-span-2 flex size-10 items-center justify-center rounded-full bg-purple-100">
+              <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" class="size-5 text-purple-900">
+                <path d="M12 3v3m0 12v3M3 12h3m12 0h3M5.6 5.6l2.1 2.1m8.6 8.6 2.1 2.1m0-12.8-2.1 2.1m-8.6 8.6-2.1 2.1" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" />
+                <circle cx="12" cy="12" r="4" stroke="currentColor" stroke-width="1.7" />
+              </svg>
+            </span>
+            <div class="col-span-9">
+              <h3 class="text-xl">Autogestión</h3>
+              <p class="mt-2 text-sm leading-relaxed text-gray-700">
+                Construimos colectivamente un espacio cultural al servicio de la comunidad.
+              </p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="relative overflow-hidden bg-purple-950 py-16 text-white md:py-24">
+      <span
+        class="pointer-events-none absolute -right-20 -top-20 size-64 rounded-full border border-white/10"
+        aria-hidden="true"
+      ></span>
+      <span
+        class="pointer-events-none absolute -right-8 -top-8 size-40 rounded-full border border-white/10"
+        aria-hidden="true"
+      ></span>
+      <div class="max-width-container relative grid items-end gap-8 md:grid-cols-2 md:gap-12">
+        <h2 class="max-w-2xl text-3xl leading-tight text-white md:text-4xl">
+          La cultura también se construye contigo
+        </h2>
+        <div class="border-l border-white/25 pl-6">
+          <p class="max-w-lg leading-relaxed text-white/85">
+            Cada idea, cada talento y cada persona puede aportar a construir una comunidad más
+            creativa y participativa.
+          </p>
+          <a
+            href="mailto:asc.vinanorte@gmail.com"
+            class="mt-6 inline-flex items-center gap-3 rounded-main bg-white px-6 py-3 font-semibold text-purple-950 transition-colors hover:bg-gray-100 focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-white"
+          >
+            Escríbenos
+            <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" class="size-4">
+              <path d="M5 12h14m-6-6 6 6-6 6" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" />
+            </svg>
+          </a>
+        </div>
+      </div>
+    </section>
   </div>
-  <MisionVision />
 </Layout>
